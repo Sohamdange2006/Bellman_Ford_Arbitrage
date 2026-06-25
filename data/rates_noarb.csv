@@ -1,0 +1,9 @@
+# FROM,TO,RATE  -- arbitrage-free market.
+# Rates come from consistent USD prices (EUR=1.1, GBP=1.3) with a 1% haircut
+# on every trade, so every round trip and triangle multiplies to < 1.
+USD,EUR,0.90
+EUR,USD,1.089
+USD,GBP,0.7615
+GBP,USD,1.287
+EUR,GBP,0.8377
+GBP,EUR,1.17
